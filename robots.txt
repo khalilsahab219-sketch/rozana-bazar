@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://khalilsahab219-sketch.github.io/rozana-bazar/sitemap.xml
