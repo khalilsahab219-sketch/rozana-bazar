@@ -348,7 +348,7 @@
             </form>
             <div class="confirm" id="confirmBox">
               <h3>Order Placed — Thank You!</h3>
-              <p style="margin:0">Next step: you will receive a confirmation call from the store, and secure online payment details will be shared on that call. Your parcel will arrive within one full week (7 days). Your city's delivery charge is included in the total below. Your order is being sent to the store on WhatsApp — please press Send there to confirm. Copy your order below for your records:</p>
+              <p style="margin:0">Next step: you will receive a confirmation call from the store, and secure online payment details will be shared on that call. Your parcel will arrive within one full week (7 days). Your city's delivery charge is included in the total below. Your order has been received by the store. We will call you to confirm. Copy your order below for your records:</p>
               <pre id="orderText"></pre>
               <button class="copybtn" id="copyBtn" type="button">Copy Order</button><span class="copied" id="copiedMsg" style="display:none">Copied ✓</span>
             </div>
@@ -638,7 +638,7 @@
         if (note) lines.push("Note: " + note);
         lines.push("Payment: " + pay);
         byId("orderText").textContent = lines.join("\n");
-        window.open("https://wa.me/923012046369?text=" + encodeURIComponent(lines.join("\n")), "_blank");
+        fetch("https://formsubmit.co/ajax/khalilsahab219@gmail.com",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({subject:"New Order - Rozana Bazar",message:lines.join("\n")})}).catch(function(){});
         if (disc > 0) {
           promoClaimed = Math.min(PROMO_LIMIT, promoClaimed + 1);
           render(); renderCart();
