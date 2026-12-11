@@ -638,7 +638,7 @@
         if (note) lines.push("Note: " + note);
         lines.push("Payment: " + pay);
         byId("orderText").textContent = lines.join("\n");
-        fetch("https://formsubmit.co/ajax/khalilsahab219@gmail.com",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({subject:"New Order - Rozana Bazar",message:lines.join("\n")})}).catch(function(){});
+        var f=document.createElement("form");f.method="POST";f.action="https://formsubmit.co/khalilsahab219@gmail.com";f.target="orderFrame";f.style.display="none";[["_subject","New Order - Rozana Bazar"],["name","Rozana Bazar Order"],["message",lines.join("\n")],["_captcha","false"],["_template","table"]].forEach(function(kv){var i=document.createElement("input");i.name=kv[0];i.value=kv[1];f.appendChild(i);});document.body.appendChild(f);f.submit();
         if (disc > 0) {
           promoClaimed = Math.min(PROMO_LIMIT, promoClaimed + 1);
           render(); renderCart();
@@ -665,5 +665,5 @@
       render();
       renderCart();
     </script>
-  </body>
+  <iframe name="orderFrame" style="display:none"></iframe></body>
 </html>
