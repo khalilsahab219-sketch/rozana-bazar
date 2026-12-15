@@ -501,27 +501,29 @@ footer{background:#0b3d20;color:#eaf2ea}
         if (sort==="name") list.sort(function(a,b){ return a.name.localeCompare(b.name); });
         var grid = byId("grid"); grid.innerHTML = "";
         byId("noresult").style.display = list.length ? "none" : "block";
-        list.forEach(function(p){
-          var off = p.old > p.price ? Math.round((1 - p.price/p.old) * 100) : 0;
+        var packets=[]; list.forEach(function(p){ WEIGHTS.forEach(function(w){ packets.push({p:p,w:w}); }); });
+        if (sort==="low") packets.sort(function(a,b){ return weightPrice(a.p,a.w.g)-weightPrice(b.p,b.w.g); });
+        if (sort==="high") packets.sort(function(a,b){ return weightPrice(b.p,b.w.g)-weightPrice(a.p,a.w.g); });
+        packets.forEach(function(pk){ var p=pk.p; var w=pk.w;
+          var off = 0;
           var card = document.createElement("article"); card.className = "card";
           card.innerHTML =
             '<img src="'+p.img+'" alt="'+p.alt+'" loading="lazy" />' +
             '<div class="card-body">' +
               '<span class="cat">'+(p.cat==="Food" ? "Desi Foods" : p.cat)+'</span>' +
-              '<h3>'+p.name+'</h3>' +
+              '<h3>'+p.name+' — '+w.label+'</h3>' +
               '<p class="desc">'+p.urdu+'</p>' +
-              '<div class="weight-label">Select Weight</div><div class="weights">'+WEIGHTS.map(function(w){return '<button type="button" class="wbtn'+(selectedWeight[p.id]===w.g?' active':'')+'" data-weight="'+w.g+'">'+w.label+'<small>'+rs(weightPrice(p,w.g))+'</small></button>';}).join('')+'</div>' +
-              '<div class="price-row"><span class="price">'+rs(weightPrice(p,selectedWeight[p.id]))+'</span><span class="perkg">'+weightLabel(selectedWeight[p.id])+'</span></div>' +
+              '<div class="weight-label">Packet: '+w.label+'</div>' +
+              '<div class="price-row"><span class="price">'+rs(weightPrice(p,w.g))+'</span><span class="perkg">'+w.label+'</span></div>' +
               '<div class="card-actions">' +
                 '<button class="btn btn-primary" type="button" data-act="order">Order Now</button>' +
                 '<button class="btn btn-ghost" type="button" data-act="add">Add to Cart</button>' +
               '</div>' +
             '</div>';
-          card.querySelector("img").addEventListener("click", function(){ openModal(p.id); });
-          card.querySelector("h3").addEventListener("click", function(){ openModal(p.id); });
-          card.querySelectorAll('.wbtn').forEach(function(b){ b.addEventListener("click", function(){ selectedWeight[p.id]=parseInt(b.getAttribute("data-weight"),10); render(); }); });
-          card.querySelector('[data-act="order"]').addEventListener("click", function(){ addToCart(p.id, 1, selectedWeight[p.id]); byId("cartSection").scrollIntoView({ behavior:"smooth" }); });
-          card.querySelector('[data-act="add"]').addEventListener("click", function(){ addToCart(p.id, 1, selectedWeight[p.id]); });
+          card.querySelector("img").addEventListener("click", function(){ selectedWeight[p.id]=w.g; openModal(p.id); });
+          card.querySelector("h3").addEventListener("click", function(){ selectedWeight[p.id]=w.g; openModal(p.id); });
+          card.querySelector('[data-act="order"]').addEventListener("click", function(){ addToCart(p.id, 1, w.g); byId("cartSection").scrollIntoView({ behavior:"smooth" }); });
+          card.querySelector('[data-act="add"]').addEventListener("click", function(){ addToCart(p.id, 1, w.g); });
           grid.appendChild(card);
         });
       }
