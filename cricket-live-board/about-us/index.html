@@ -8,17 +8,50 @@ header{background:linear-gradient(135deg,#fff3d6,#ffe9b8);border-bottom:1px soli
 .box{background:#fff;border:1px solid #ead9ae;border-radius:18px;padding:22px;margin-top:16px}
 h1{font-family:Poppins,sans-serif;color:#8a6508;line-height:1.15}h2{font-family:Poppins,sans-serif;color:#8a6508;font-size:21px;margin-top:24px}
 a{color:#8a6508;font-weight:700}footer{text-align:center;color:#6b5a33;padding:26px 16px;font-size:14px}footer a{margin:0 6px}
+
+/* pro-v3: professional picture lists (user 2026-12-15) */
+.pro-list{display:grid;gap:12px;margin:14px 0}
+.pro-item{display:flex;gap:14px;align-items:center;background:linear-gradient(145deg,#fff,#fffaf0);border:1px solid #ead9ae;border-radius:18px;padding:14px;box-shadow:0 6px 18px rgba(138,101,8,.10);color:#2b2110}
+a.pro-item:hover{border-color:#d9a91f;transform:translateY(-2px)}a.pro-item{transition:transform .15s ease,border-color .15s ease}
+.pro-thumb{flex:none;width:66px;height:66px;border-radius:16px;display:grid;place-items:center;color:#fff;background:linear-gradient(145deg,#8a6508,#d9a91f);box-shadow:inset 0 0 0 2px rgba(255,255,255,.25)}
+.pro-thumb svg{width:38px;height:38px}
+.pro-thumb.t-cricket{background:linear-gradient(145deg,#0b5d3b,#19a05a)}
+.pro-thumb.t-gold{background:linear-gradient(145deg,#8a6508,#f5c542)}
+.pro-thumb.t-dollar{background:linear-gradient(145deg,#14532d,#22a35a)}
+.pro-thumb.t-bisp{background:linear-gradient(145deg,#7c2d4e,#d96a8b)}
+.pro-thumb.t-petrol{background:linear-gradient(145deg,#7a3b06,#e07b24)}
+.pro-thumb.t-jobs{background:linear-gradient(145deg,#1e4f7a,#3b8ac2)}
+.pro-thumb.t-weather{background:linear-gradient(145deg,#2b6cb0,#63b3d9)}
+.pro-thumb.t-prize{background:linear-gradient(145deg,#553c7a,#8b6fc7)}
+.pro-thumb.t-news{background:linear-gradient(145deg,#6b4a12,#b8860b)}
+.pro-thumb.t-player{background:linear-gradient(145deg,#0b5d3b,#d9a91f);font-family:Poppins,sans-serif;font-weight:900;font-size:20px}
+.pro-main{flex:1;min-width:0}
+.pro-top{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:5px}
+.badge{display:inline-block;background:#fff3cf;border:1px solid #e3b93e;color:#7a5a08;font-size:11.5px;font-weight:900;letter-spacing:.04em;padding:4px 10px;border-radius:999px;text-transform:uppercase}
+.badge.live{background:#c0392b;border-color:#c0392b;color:#fff}
+.badge.today{background:#f5c542;border-color:#d9a91f;color:#241a02}
+.badge.result{background:#0b5d3b;border-color:#0b5d3b;color:#fff}
+.badge.upcoming{background:#fff;border-color:#d9c48a;color:#8a6508}
+.pro-title{font-family:Poppins,Inter,sans-serif;font-weight:800;font-size:18.5px;line-height:1.3}
+.pro-sub{color:#6b5a33;font-size:14.5px;line-height:1.45;margin-top:3px}
+.pro-front{flex:none;text-align:right;font-family:Poppins,Inter,sans-serif;font-weight:900;color:#8a6508;font-size:17px;line-height:1.3;max-width:34%}
+.pro-front small{display:block;font-size:11.5px;color:#8a7a4d;font-weight:800;letter-spacing:.04em}
+.pro-arrow{flex:none;width:34px;height:34px;border-radius:50%;background:#f5c542;display:grid;place-items:center;font-weight:900;font-size:19px;color:#241a02}
+.match-card{border-left:6px solid #0b5d3b}
+.match-card .pro-title{font-size:19.5px}
+.news-card{border-left:6px solid #d9a91f}
+.hist summary{display:flex;gap:12px;align-items:center;list-style:none}
+.hist summary::-webkit-details-marker{display:none}
+.hist summary .pro-thumb{width:48px;height:48px;border-radius:13px}
+.hist summary .pro-thumb svg{width:28px;height:28px}
+@media(max-width:560px){.pro-thumb{width:54px;height:54px;border-radius:14px}.pro-thumb svg{width:31px;height:31px}.pro-title{font-size:16.5px}.pro-front{font-size:14.5px;max-width:30%}.pro-item{gap:11px;padding:12px}}
 </style><link rel="canonical" href="https://khalilsahab219-sketch.github.io/rozana-bazar/cricket-live-board/about-us/"><meta name="robots" content="index,follow"><meta property="og:title" content="About Us | Cricket Live Board"><meta property="og:type" content="website"><meta property="og:url" content="https://khalilsahab219-sketch.github.io/rozana-bazar/cricket-live-board/about-us/"><meta property="og:image" content="https://khalilsahab219-sketch.github.io/rozana-bazar/cricket-live-board/og.svg"><meta name="twitter:card" content="summary_large_image"></head>
 <body><header><div class="logo">Cricket Live Board</div><span class="live">● LIVE</span></header><div class="wrap">
 <nav class="menu"><a href="../">Home</a><a href="../cricket-live-score/">Cricket</a><a href="../dollar-rate/">Dollar</a><a href="../gold-rate/">Gold</a><a href="../8171-check/">8171</a><a href="../petrol-price/">Petrol</a><a href="../jobs/">Jobs</a><a href="../weather/">Weather</a><a href="../prize-bond/">Prize Bond</a></nav>
 <div class="box"><h1>About Us</h1>
 <p><b>Cricket Live Board</b> Pakistan ke logon ke liye asaan alfaaz mein maloomat dene wali website hai.</p>
 <h2>Yahan kya milta hai?</h2>
-<ul><li>Cricket live score, match schedule, result aur player signing</li>
-<li>Dollar rate, sona (gold) rate aur petrol price, date ke sath</li>
-<li>8171 BISP payment check ka official tareeqa</li>
-<li>Jobs, mausam (weather) aur prize bond result</li>
-<li>Purana data / history aur roz ki daily news</li></ul>
+<div class="pro-list"><div class="pro-item "><span class="pro-thumb t-cricket" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="17" fill="#fff" opacity=".95"/><path d="M14 12c6 7 6 17 0 24M34 12c-6 7-6 17 0 24" stroke="#0b5d3b" stroke-width="3" stroke-dasharray="4 3" fill="none"/></svg></span><span class="pro-main"><span class="pro-title">Cricket live score, match schedule, result aur player signing</span></span></div><div class="pro-item "><span class="pro-thumb t-gold" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M10 34h28l-4-9H14l-4 9Z" fill="#fff"/><path d="M16 22h16l-3-8H19l-3 8Z" fill="#fff" opacity=".85"/><path d="M7 41h34" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg></span><span class="pro-main"><span class="pro-title">Dollar rate, sona (gold) rate aur petrol price, date ke sath</span></span></div><div class="pro-item "><span class="pro-thumb t-bisp" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="17" r="8" fill="#fff"/><path d="M9 41c2-9 8-13 15-13s13 4 15 13H9Z" fill="#fff"/></svg></span><span class="pro-main"><span class="pro-title">8171 BISP payment check ka official tareeqa</span></span></div><div class="pro-item "><span class="pro-thumb t-jobs" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="7" y="16" width="34" height="23" rx="4" fill="#fff"/><path d="M17 16v-4a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v4M7 27h34" stroke="#3b8ac2" stroke-width="4" fill="none"/></svg></span><span class="pro-main"><span class="pro-title">Jobs, mausam (weather) aur prize bond result</span></span></div><div class="pro-item "><span class="pro-thumb t-news" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="8" y="10" width="27" height="29" rx="3" fill="#fff"/><path d="M35 17h4a3 3 0 0 1 3 3v16a5 5 0 0 1-5 5M14 18h15M14 25h15M14 32h10" stroke="#b8860b" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg></span><span class="pro-main"><span class="pro-title">Purana data / history aur roz ki daily news</span></span></div></div>
 <h2>Humara maqsad</h2>
 <p>Har cheez asaan alfaaz mein ho, taake har banda bina mushkil samajh sake. Jo cheez kholein, andar sirf usi cheez ka data ho.</p>
 <p>Ye website kisi official idaray ki website nahi hai. Hum ICC, PCB ya BISP se affiliated nahi hain.</p><p><a href="../">← Home par wapas jayein</a></p></div></div>
