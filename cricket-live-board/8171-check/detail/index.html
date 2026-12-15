@@ -285,14 +285,14 @@ document.getElementById('easyClear').addEventListener('click',function(){input.v
 <script>
 (function(){
 var q=new URLSearchParams(location.search).get('s')||'main';
-var target=document.getElementById(q);
+var target=document.getElementById(q)||document.getElementById('main')||document.getElementById('matches');
 document.querySelectorAll('.rates,.tabs,.breaking,.box,.tool,.faq,.match-box,.hist,.ad-slot,.help-box,.easy-search').forEach(function(el){
   if(el!==target && !(target&&el.contains(target))) el.style.display='none';
 });
 if(target){target.style.display='';var h=target.querySelector('h2,h3');if(h)document.title=h.textContent.trim()+' | Cricket Live Board';}
 var back=document.createElement('a');back.className='back-btn';back.href='../';back.textContent='← Wapas topic page par jayein';
-var wrap=document.querySelector('.wrap');if(wrap&&target)wrap.insertBefore(back,target);
-window.scrollTo(0,0);
+var wrap=document.querySelector('.wrap');if(wrap&&target){wrap.insertBefore(target,wrap.firstChild);wrap.insertBefore(back,target);}
+if(target){setTimeout(function(){window.scrollTo(0,Math.max(0,target.getBoundingClientRect().top+window.pageYOffset-70));},50);}
 })();
 </script>
 </body></html>
