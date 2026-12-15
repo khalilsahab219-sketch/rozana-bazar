@@ -45,6 +45,23 @@ a.pro-item:hover{border-color:#d9a91f;transform:translateY(-2px)}a.pro-item{tran
 .hist summary .pro-thumb{width:48px;height:48px;border-radius:13px}
 .hist summary .pro-thumb svg{width:28px;height:28px}
 @media(max-width:560px){.pro-thumb{width:54px;height:54px;border-radius:14px}.pro-thumb svg{width:31px;height:31px}.pro-title{font-size:16.5px}.pro-front{font-size:14.5px;max-width:30%}.pro-item{gap:11px;padding:12px}}
+
+/* team picture badges */
+.team-vs{flex:none;width:112px;height:78px;display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,#fff8e7,#f3e2b3);border:1px solid #ead9ae;border-radius:16px;padding:5px 6px;box-sizing:border-box}
+.team-badge{flex:none;width:46px;height:62px;border-radius:12px 12px 16px 16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;color:var(--tc,#fff);background:linear-gradient(160deg,var(--c1) 0%,var(--c1) 58%,var(--c2) 58.5%,var(--c2) 100%);border:2px solid #fff;box-shadow:0 3px 8px rgba(43,33,16,.28),inset 0 0 0 1px rgba(255,255,255,.35);text-align:center;overflow:hidden}
+.team-badge b{font-family:Poppins,Inter,sans-serif;font-weight:900;font-size:15px;line-height:1;letter-spacing:.2px;text-shadow:0 1px 2px rgba(0,0,0,.35)}
+.team-badge i{font-style:normal;font-family:Poppins,Inter,sans-serif;font-weight:700;font-size:6.5px;line-height:1.05;letter-spacing:.4px;opacity:.95;padding:0 2px}
+.team-badge::before{content:"";width:22px;height:7px;border-radius:0 0 10px 10px;background:rgba(255,255,255,.85);margin-top:-8px;margin-bottom:5px}
+.vs-pill{flex:none;z-index:2;width:27px;height:27px;margin:0 -7px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#f5c542,#d9a91f);color:#2b2110;font-family:Poppins,Inter,sans-serif;font-weight:900;font-size:10px;border:2px solid #fff;box-shadow:0 2px 6px rgba(43,33,16,.3)}
+.team-vs.quad{width:112px;flex-wrap:wrap;gap:4px}
+.team-vs.quad .team-badge{width:46px;height:32px;border-radius:9px}
+.team-vs.quad .team-badge::before{display:none}
+.team-vs.quad .team-badge b{font-size:12px}
+.team-vs.quad .team-badge i{display:none}
+.team-vs.single .team-badge{width:62px}
+.pro-thumb.t-player{flex-direction:column;gap:3px;line-height:1}
+.pro-thumb.t-player small{font-family:Poppins,Inter,sans-serif;font-weight:800;font-size:9px;letter-spacing:.5px;background:rgba(255,255,255,.92);color:#2b2110;border-radius:20px;padding:2px 6px}
+@media(max-width:560px){.team-vs{width:92px;height:68px;padding:4px}.team-badge{width:38px;height:54px}.team-badge b{font-size:12.5px}.team-badge i{font-size:5.5px}.vs-pill{width:23px;height:23px;font-size:8.5px;margin:0 -6px}.team-vs.quad{width:92px}.team-vs.quad .team-badge{width:38px;height:28px}}
 </style><link rel="canonical" href="https://khalilsahab219-sketch.github.io/rozana-bazar/cricket-live-board/contact-us/"><meta name="robots" content="index,follow"><meta property="og:title" content="Contact Us | Cricket Live Board"><meta property="og:type" content="website"><meta property="og:url" content="https://khalilsahab219-sketch.github.io/rozana-bazar/cricket-live-board/contact-us/"><meta property="og:image" content="https://khalilsahab219-sketch.github.io/rozana-bazar/cricket-live-board/og.svg"><meta name="twitter:card" content="summary_large_image"></head>
 <body><header><div class="logo">Cricket Live Board</div><span class="live">● LIVE</span></header><div class="wrap">
 <nav class="menu"><a href="../">Home</a><a href="../cricket-live-score/">Cricket</a><a href="../dollar-rate/">Dollar</a><a href="../gold-rate/">Gold</a><a href="../8171-check/">8171</a><a href="../petrol-price/">Petrol</a><a href="../jobs/">Jobs</a><a href="../weather/">Weather</a><a href="../prize-bond/">Prize Bond</a></nav>
